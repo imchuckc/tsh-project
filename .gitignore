@@ -1,0 +1,23 @@
+# 数据湖 (本地数据, 不入库)
+data/
+
+# 环境与密钥
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# uv
+uv.lock
+
+# 临时/输出
+*.log
+output/
+__marimo__/
