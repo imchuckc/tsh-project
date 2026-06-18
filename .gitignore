@@ -14,9 +14,6 @@ __pycache__/
 .ruff_cache/
 .ipynb_checkpoints/
 
-# uv
-uv.lock
-
 # 临时/输出
 *.log
 output/
